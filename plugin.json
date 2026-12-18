@@ -1,0 +1,17 @@
+{
+  "name": "hpe-cosmetic-claim-substantiation",
+  "displayName": "Kiểm chứng bằng chứng khoa học cho tuyên bố công dụng mỹ phẩm (Claims)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hpe-cosmetic-claim-substantiation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm chứng bằng chứng khoa học cho tuyên bố công dụng mỹ phẩm (Claims) - Thẩm định tính hợp pháp và bằng chứng khoa học cho các tuyên bố công dụng mỹ phẩm | AI Skill Y tế & Giáo dục",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hpe-cosmetic-claim-substantiation cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hpe-cosmetic-claim-substantiation"
+  ]
+}
